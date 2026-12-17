@@ -1156,9 +1156,10 @@ input[type=checkbox],input[type=radio]{width:22px;height:22px;flex:none}
 @media (prefers-reduced-motion:no-preference){
 html.js .tree .lf{animation:trSw var(--t) calc(var(--d)*-2) ease-in-out infinite alternate}
 html.js .tree.off .lf{animation-play-state:paused}
-html.js .obj:hover .tree .lf{animation-duration:calc(var(--t)/2.4)}
 }
 @keyframes trSw{from{rotate:calc(var(--a)*-1)}to{rotate:var(--a)}}
+html.s2 .obj .halo{animation:none;filter:none;opacity:1;width:128%;background:radial-gradient(closest-side,color-mix(in srgb,var(--sun) 34%,transparent) 0%,color-mix(in srgb,var(--sun) 22%,transparent) 55%,transparent 100%)}
+.obj .tree{backface-visibility:hidden}
 /* inscription */
 .s2 .inscription{padding:clamp(60px,8vw,110px) 0 0}
 .ins{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start;margin-top:clamp(34px,4.500vw,52px)}
