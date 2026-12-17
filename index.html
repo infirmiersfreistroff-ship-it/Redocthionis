@@ -171,7 +171,7 @@ html:not(.js) .sc:first-child{opacity:1;transform:none}html:not(.js) .txt{min-he
 <section class="forwho" data-view="accueil">
   <div class="wrap">
     <h2 class="title rise">Pour qui&nbsp;?</h2>
-    <div class="p3 rise"><p class="pqc">Vous vivez avec <a href="#ateliers" data-f="diabete">un diabète</a>, <a href="#ateliers" data-f="diabete">un pré-diabète</a>, <a href="#ateliers" data-f="poids">un surpoids ou une obésité</a>, <a href="#ateliers" data-f="coeur">une insuffisance cardiaque</a>&nbsp;?<span>Ce programme est fait pour vous.</span></p>
+    <div class="p3 rise"><p class="pqc">Vous vivez avec <span class="pqw">un diabète</span>, <span class="pqw">un pré-diabète</span>, <span class="pqw">un surpoids ou une obésité</span>, <span class="pqw">une insuffisance cardiaque</span>&nbsp;?<span>Ce programme est fait pour vous.</span></p>
       <a class="more" href="#ateliers">Voir les ateliers</a></div>
   </div>
 </section>
@@ -774,9 +774,8 @@ html:not(.js) .sc .gp,html:not(.js) .sc .gr,html:not(.js) .sc .gw{transform:none
 @media (prefers-reduced-motion:reduce){.sc .gp,.sc .gr,.sc .gw{transform:none;animation:none!important}.sc .gd{stroke-dashoffset:0;animation:none!important}.sc .gf,.sc .gb,.sc .gs,.sc .gping{animation:none!important}}
 .p3{margin-top:clamp(30px,4vw,50px)}
 .pqc{font-family:var(--head);font-weight:700;font-size:clamp(27px,4.200vw,56px);line-height:1.28;letter-spacing:-.03em;color:var(--ink);max-width:19em}
-.pqc a{color:inherit;text-decoration:none;background:linear-gradient(var(--sun),var(--sun)) no-repeat left 88%/100% .22em;transition:background-size .35s var(--ease),color .3s;padding:0 .04em}
-.pqc a:hover,.pqc a:focus-visible{background-size:100% 100%;background-position:left 50%}
-.pqc span{display:block;margin-top:.5em;color:var(--accent)}
+.pqc .pqw{color:inherit;text-decoration:none;background:linear-gradient(var(--sun),var(--sun)) no-repeat left 88%/100% .22em;transition:background-size .35s var(--ease),color .3s;padding:0 .04em}
+.pqc>span:not(.pqw){display:block;margin-top:.5em;color:var(--accent)}
 .p3 .more{display:inline-block;margin-top:34px;font-size:18px}
 html.s2 .scene{height:560vh}
 .steps{padding:clamp(70px,9vw,120px) 0 0}
