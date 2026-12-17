@@ -1158,7 +1158,7 @@ html.js .tree .lf{animation:trSw var(--t) calc(var(--d)*-2) ease-in-out infinite
 html.js .tree.off .lf{animation-play-state:paused}
 }
 @keyframes trSw{from{rotate:calc(var(--a)*-1)}to{rotate:var(--a)}}
-html.s2 .hero .obj .halo{animation:none;filter:none;opacity:1;width:132%;background:radial-gradient(closest-side,rgba(255,172,50,.24) 0%,rgba(255,172,50,.22) 58%,rgba(255,172,50,.1) 78%,rgba(255,172,50,0) 100%)}
+html.s2 .hero .obj .halo{animation:none;filter:none;opacity:1;width:132%;background:radial-gradient(closest-side,rgba(255,172,50,.5) 0%,rgba(255,172,50,.44) 56%,rgba(255,172,50,.2) 78%,rgba(255,172,50,0) 100%)}
 .obj .tree{backface-visibility:hidden}
 @media (max-width:640px){
 .scene .in>*{min-width:0}.scene .prog{max-width:100%}.scene .prog i{min-width:0;flex:1 1 0}.scene .pane h3,.scene .pane p{overflow-wrap:anywhere}
@@ -1175,8 +1175,8 @@ html.s2 .hero .obj .halo{animation:none;filter:none;opacity:1;width:132%;backgro
 }
 .s2 .hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}.s2 .hero>*{min-width:0}
 @media (max-width:900px){.s2 .hero{grid-template-columns:minmax(0,1fr)}}
-@keyframes haloP{from{opacity:.7;transform:scale(.985)}to{opacity:1;transform:scale(1.03)}}
-@media (prefers-reduced-motion:no-preference){html.s2 .hero .obj .halo{animation:haloP 3.6s ease-in-out infinite alternate}}
+@keyframes haloP{from{opacity:.38;transform:scale(.9)}to{opacity:1;transform:scale(1.12)}}
+@media (prefers-reduced-motion:no-preference){html.s2 .hero .obj .halo{animation:haloP 2.4s ease-in-out infinite alternate}}
 .etpvid{position:relative}
 .etps{position:absolute;right:16px;top:16px;display:inline-flex;align-items:center;gap:9px;border:0;cursor:pointer;background:#fff;color:var(--ink);font:700 15px var(--head);padding:11px 18px 11px 14px;border-radius:40px;box-shadow:0 10px 28px rgba(6,24,63,.3)}
 .etps:hover{background:var(--sun)}.etps[hidden]{display:none}
